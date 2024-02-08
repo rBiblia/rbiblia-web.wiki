@@ -31,7 +31,7 @@ yarn encore dev --watch
 
 Site will be hosted at [localhost](http://localhost).
 
-## Elastic variant
+## Simplified variant
 
 ### Run container
 
