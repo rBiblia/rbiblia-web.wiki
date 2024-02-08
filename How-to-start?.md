@@ -4,7 +4,7 @@ This is simplified version of the tutorial describing how to setup project for d
 
 You need `Docker` and `Make` (part of the *NIX systems) to be installed locally on your machine.
 
-## Step by step instruction:
+## Step by step instruction
 
 - clone [rbiblia-web](https://github.com/rBiblia/rbiblia-web) repo to your local drive
 
