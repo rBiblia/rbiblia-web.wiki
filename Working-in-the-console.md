@@ -7,23 +7,23 @@ Database for the project is filled with translations data gathered from the *.bi
 ### Import single translation from a given file (eg. env_kjv.bibx)
 
 ```bash
-$ bin/console i --file en_kjv.bibx
+php bin/console.php i --file en_kjv.bibx
 ```
 
 ### Import all translations
 
 ```bash
-$ bin/console i --all
+php bin/console.php i --all
 ```
 
 ### Import translations for a given language group only (eg. en)
 
 ```bash
-$ bin/console i --all --language en
+php bin/console.php i --all --language en
 ```
 
 ### Import authorized translations for a given language group only
 
 ```bash
-$ bin/console i --all --language pl --authorised 1
+php bin/console.php i --all --language pl --authorised 1
 ```
